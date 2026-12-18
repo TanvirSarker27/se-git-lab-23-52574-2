@@ -1,0 +1,16 @@
+**Card Serial:** T-01
+
+**Title:** Teacher Login
+
+**User Story:**
+
+As a teacher,  
+I want to log in with my teacher ID and password,  
+So that I can securely access my library account.
+
+**Acceptance Criteria:**
+
+1. Teacher can enter a teacher ID.
+2. Teacher can enter a password.
+3. Valid credentials allow the teacher to access the library dashboard.
+4. Invalid credentials display an error message.
