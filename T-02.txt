@@ -1,0 +1,14 @@
+Card Serial: T-02
+
+Title: Teacher Registration
+
+User Story:
+As a new member,
+I want to register an account,
+So that I can use the system.
+
+Acceptance Criteria:
+1. User can enter their name.
+2. User can enter an email address.
+3. User can create a password.
+4. The system saves valid registration information.
